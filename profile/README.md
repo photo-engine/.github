@@ -24,7 +24,7 @@ flowchart LR
 ## Highlights
 
 - **Static public site** — fast, cheap to host, nothing for visitors to wait on.
-- **Multilingual by design** — EN and UK with `/en/`, `/uk/` URLs and hreflang; adding a language needs no code changes.
+- **Multilingual by design** — English and Ukrainian, with `/en/` and `/uk/` URLs and hreflang; adding a language needs no code changes.
 - **Image pipeline** — uploads become AVIF/WebP variants; metadata is stripped except copyright.
 - **API-first** — the OpenAPI spec generates typed clients for the admin and the website.
 - **Engine and theme are separate** — the same engine can serve a different design.
