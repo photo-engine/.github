@@ -31,7 +31,7 @@ flowchart LR
 
 ## Status
 
-Work in progress — the repositories are being set up.
+Work in progress — the repositories are being set up. Follow the [roadmap](https://github.com/orgs/photo-engine/projects/1) for progress.
 
 ---
 
