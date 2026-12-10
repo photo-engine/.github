@@ -31,9 +31,10 @@ flowchart LR
 
 ## Status
 
-Work in progress — the repositories are being set up. Follow the [roadmap](https://github.com/orgs/photo-engine/projects) for progress.
+Work in progress — the repositories are being set up.
 
 ---
 
 Built by **Polina Prokofieva** — photographer and developer.
-[LinkedIn](https://www.linkedin.com/in/YOUR-PROFILE) · [Instagram](https://www.instagram.com/YOUR-PROFILE)
+
+[LinkedIn](https://www.linkedin.com/in/polina-prokofieva-182a2416a/) · [Instagram](https://www.instagram.com/p.polina.photo)
