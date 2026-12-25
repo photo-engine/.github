@@ -31,7 +31,7 @@ flowchart LR
 
 ## Status
 
-Work in progress — the repositories are being set up. Follow the [roadmap](https://github.com/orgs/photo-engine/projects/1) for progress.
+Work in progress. The `api` has its foundation and database schema in place, and its endpoints come next; `admin` and `website` come after that. See the [roadmap](https://github.com/orgs/photo-engine/projects/1) for details.
 
 ---
 
